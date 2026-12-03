@@ -1,0 +1,17 @@
+{
+  "name": "curso_mcp_conversor_moneda",
+  "version": "1.0.0",
+  "description": "MCP de cambio monetario",
+  "license": "MIT",
+  "author": "Adolfo González",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "inspector": "npx @modelcontextprotocol/inspector --config mcp-inspector.json --server servidor-mcp-monedas",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}
