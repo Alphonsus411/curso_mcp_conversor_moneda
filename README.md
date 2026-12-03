@@ -69,6 +69,14 @@ También funciona en minúsculas (`from = usd`, `to = eur`).
 
 Si la API devolviera una moneda base distinta de USD, ambas herramientas fallan con `La API devolvió una moneda base inesperada (X); se esperaba USD`.
 
+## Prueba manual
+
+```bash
+npm run probar
+```
+
+Ejecuta [probar.mjs](probar.mjs), que arranca el servidor, llama a ambas herramientas (casos correctos y de error) e imprime las respuestas. No hace aserciones: hay que revisar la salida a ojo, y usa la API real, así que necesita conexión.
+
 ## Probar desde la línea de comandos
 
 El modo CLI del inspector permite llamar a las herramientas sin abrir el navegador:

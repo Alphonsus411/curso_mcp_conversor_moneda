@@ -7,6 +7,7 @@
   "type": "module",
   "main": "main.js",
   "scripts": {
+    "probar": "node probar.mjs",
     "inspector": "npx @modelcontextprotocol/inspector --config mcp-inspector.json --server servidor-mcp-monedas",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
